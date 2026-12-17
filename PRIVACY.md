@@ -1,10 +1,9 @@
-# Privacidad
+# Privacy Policy — SenseiCalc
 
-SenseiCalc **no recoge, no almacena y no transmite ningún dato**.
+SenseiCalc does not collect, store, transmit, or share any personal data.
+The app works fully offline, has no accounts, no analytics, no advertising,
+and no trackers. All calculations happen on the device.
 
-- Sin conexión a internet: la app no declara permiso de red.
-- Sin cuentas, sin analítica, sin publicidad, sin rastreadores.
-- Sin Google Play Services, Firebase ni SDK de terceros de seguimiento.
-- Los valores que introduces (peso, temperatura, horas) solo viven en memoria mientras usas la app y desaparecen al cerrarla.
+Contact: through the GitHub repository https://github.com/team-tssc/Sensei.Calc
 
-Autor: TEAM · Organización: The Sad Sheep Company.
+Last updated: 2026-12-17
