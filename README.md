@@ -49,8 +49,6 @@ Requiere JDK 17 y Android SDK 35. Ver [docs/compilacion.md](docs/compilacion.md)
 - [Fórmula y constantes](docs/formula-y-constantes.md)
 - [Guía de compilación](docs/compilacion.md)
 - [Privacidad](PRIVACY.md) · [Seguridad](SECURITY.md) · [Contribuir](CONTRIBUTING.md) · [Cambios](CHANGELOG.md)
-- [Solicitud de inclusión en F-Droid](docs/fdroid-inclusion.md)
-- [Subida a GitHub o GitLab y tag v1.0](docs/subida-a-github-o-gitlab.md)
 
 ## Licencia
 
