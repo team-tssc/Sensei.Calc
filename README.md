@@ -4,6 +4,10 @@ Calculadora de pérdidas insensibles para personal de enfermería. Aplicación A
 
 **Autor:** TEAM · **Organización:** The Sad Sheep Company · **Licencia:** GPL-3.0
 
+## Descarga
+
+[Descargar SenseiCalc 1.0.1](https://github.com/team-tssc/Sensei.Calc/releases/tag/v1.0.1)
+
 ## Qué hace
 
 Calcula las pérdidas insensibles por tramos de estancia: cada tramo tiene su temperatura y sus horas, y el resultado es la suma de todos los tramos, con dos decimales.
