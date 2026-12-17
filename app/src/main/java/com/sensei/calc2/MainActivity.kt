@@ -496,30 +496,49 @@ fun SenseiCalc2() {
                 .navigationBarsPadding()
                 .padding(horizontal = 16.dp, vertical = 14.dp)
                 .liquidGlass({ time }, { pressAnim }, { alerta }, radiusDp = 24f)
+                // Fondo oscuro opaco: contraste garantizado del resultado en
+                // normal, febrícula e hipertermia roja respirando.
+                .background(Color(0xE6120A14), RoundedCornerShape(24.dp))
                 .padding(horizontal = 20.dp, vertical = 12.dp),
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Column {
+            Column(Modifier.weight(1f)) {
                 Text(
                     "PÉRDIDAS INSENSIBLES",
                     color = acento,
                     fontSize = 11.sp,
                     fontWeight = FontWeight.Bold,
-                    letterSpacing = 2.sp
+                    letterSpacing = 1.sp,
+                    maxLines = 1,
+                    softWrap = false
                 )
                 Text(
                     "${String.format(java.util.Locale.US, "%.3f", peso)} kg · ${tramos.size} tramo(s)",
                     color = Color(0xD9FFFFFF),
-                    fontSize = 13.sp
+                    fontSize = 13.sp,
+                    maxLines = 1,
+                    softWrap = false
                 )
             }
+            // Una sola fila siempre: la fuente se auto-escala según la longitud
+            // (p. ej. "1509.75 ml" y valores mayores no parten "ml" abajo).
+            val resultado = "${fmtMl(total)} ml"
             Text(
-                "${fmtMl(total)} ml",
+                resultado,
                 color = Color.White,
-                fontSize = 42.sp,
+                fontSize = when {
+                    resultado.length <= 8 -> 42.sp
+                    resultado.length <= 10 -> 34.sp
+                    resultado.length <= 12 -> 28.sp
+                    else -> 24.sp
+                },
                 fontWeight = FontWeight.ExtraBold,
-                style = TextStyle(shadow = Shadow(Color.Black, Offset(0f, 3f), 8f))
+                maxLines = 1,
+                softWrap = false,
+                textAlign = TextAlign.End,
+                style = TextStyle(shadow = Shadow(Color.Black, Offset(0f, 2f), 4f)),
+                modifier = Modifier.padding(start = 12.dp)
             )
         }
     }

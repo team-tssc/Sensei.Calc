@@ -1,0 +1,1 @@
+The floating result bar now always fits on a single line, with a dark opaque background for guaranteed contrast in normal, low-grade fever and hyperthermia states.

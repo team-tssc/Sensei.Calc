@@ -17,6 +17,6 @@ SenseiCalc is a native Android calculator for insensible fluid losses, aimed at 
 
 **Anti-features:** None. No internet permission, no ads, no trackers, no analytics, no Google Play Services, no Firebase. The app collects and transmits no data.
 
-**Build:** Gradle wrapper included, JDK 17, compileSdk/targetSdk 35, minSdk 33 (AGSL RuntimeShader requires Android 13+). Dependencies only from google() and mavenCentral() (AndroidX/Compose, JUnit for tests). Fastlane metadata in `fastlane/metadata/android/en-US/` (fallback) and `es-MX/`. First release is tagged v1.0 (versionName 1.0, versionCode 1).
+**Build:** Gradle wrapper included, JDK 17, compileSdk/targetSdk 35, minSdk 33 (AGSL RuntimeShader requires Android 13+). Dependencies only from google() and mavenCentral() (AndroidX/Compose, JUnit for tests). Fastlane metadata in `fastlane/metadata/android/en-US/` (fallback) and `es-MX/`. First release is tagged v1.0 (versionName 1.0, versionCode 1); latest release v1.0.1 (versionName 1.0.1, versionCode 2).
 
 **Why it should be included:** Free/libre, privacy-respecting clinical calculation tool with a documented formula source; useful for nursing staff who currently compute insensible losses by hand per segment when temperature changes during a shift.

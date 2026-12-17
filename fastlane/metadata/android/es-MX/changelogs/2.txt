@@ -1,0 +1,1 @@
+El resultado de la barra flotante ahora cabe siempre en una sola fila, con fondo oscuro opaco para contraste garantizado en normal, febrícula e hipertermia.
