@@ -1,0 +1,2 @@
+First release
+Immersive full screen, temperature-based alert color, contrast on total weight and temperature, defensive startup.

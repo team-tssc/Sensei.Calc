@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gota de agua de vidrio con brillo especular, zona segura central -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path
+        android:fillColor="#7EE8FA"
+        android:pathData="M54,22 C54,22 34,48 34,63 a20,20 0 1,0 40,0 C74,48 54,22 54,22z"/>
+    <path
+        android:fillColor="#12B5D6" android:fillAlpha="0.55"
+        android:pathData="M54,30 C54,30 40,50 40,62 a14,14 0 1,0 28,0 C68,50 54,30 54,30z"/>
+    <path
+        android:fillColor="#FFFFFF" android:fillAlpha="0.9"
+        android:pathData="M46,54 a7,11 18 1,0 6,10 a7,11 18 1,0 -6,-10z"/>
+    <path
+        android:fillColor="#FFFFFF" android:fillAlpha="0.95"
+        android:pathData="M63,70 a3.2,3.2 0 1,0 0.1,0z"/>
+</vector>

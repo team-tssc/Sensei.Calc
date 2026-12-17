@@ -1,0 +1,9 @@
+SenseiCalc calculates insensible fluid losses by stay segment for nursing staff: weight × temperature-based constant × hours, summed per segment, with the result in millilitres and two decimals always visible.
+
+Only the filling-guide constants are used: hypothermia 0.3, normothermia 0.5, low-grade fever 0.7, hyperthermia 1. The values are taken and calculated based on the manual Procedimiento para la Atención Médica en el Proceso de Hospitalización en las Unidades Médicas Hospitalarias de Segundo Nivel, clave 2660-003-056, owned by the Instituto Mexicano del Seguro Social, in its most recent update. Specifically, Anexo 5, dato 41. SenseiCalc is not a product of the Instituto Mexicano del Seguro Social and is not endorsed by it.
+
+Adult, Pediatric and Neonatal modes. In Neonatal mode, kilograms and grams are separate sliders (10 g steps) for a specific calculation. One segment by default at 36.5 °C and 7 hours, maximum 12 hours per segment, with additional segments when temperature changes during the stay. In hyperthermia the interface turns intense red with accelerated breathing brightness.
+
+No internet, no ads, no trackers, no data collection. Calculation tool: it does not replace clinical judgement.
+
+Author: TEAM. Organization: The Sad Sheep Company. License GPL-3.0.

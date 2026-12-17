@@ -1,0 +1,9 @@
+SenseiCalc calcula las pérdidas insensibles por tramos de estancia para personal de enfermería: peso × constante según temperatura × horas, sumado por tramo, con el resultado en mililitros y dos decimales siempre visible.
+
+Constantes únicamente de la guía de llenado: hipotermia 0.3, normotermia 0.5, febrícula 0.7, hipertermia 1. Los valores son tomados y calculados en base al manual Procedimiento para la Atención Médica en el Proceso de Hospitalización en las Unidades Médicas Hospitalarias de Segundo Nivel, clave 2660-003-056, propiedad del Instituto Mexicano del Seguro Social, en su más reciente actualización. Específicamente, Anexo 5, dato 41. SenseiCalc no es un producto del Instituto Mexicano del Seguro Social ni está avalado por él.
+
+Modos Adulto, Pediátrico y Neonato. En Neonato, kilogramos y gramos van en barras separadas (pasos de 10 g) para un cálculo específico. Un tramo por defecto a 36.5 °C y 7 horas, máximo 12 horas por tramo, con tramos adicionales cuando la temperatura cambia durante la estancia. En hipertermia la interfaz pasa a rojo intenso con respiración acelerada de brillo.
+
+Sin internet, sin anuncios, sin rastreadores, sin recogida de datos. Herramienta de cálculo: no sustituye el criterio clínico.
+
+Autor: TEAM. Organización: The Sad Sheep Company. Licencia GPL-3.0.

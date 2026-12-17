@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aurora azul/cian: fondo sólido + halos -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#0B2A4A"
+        android:pathData="M0,0h108v108h-108z"/>
+    <path android:fillColor="#1B6FD1" android:fillAlpha="0.85"
+        android:pathData="M-10,38 C20,10 55,6 84,22 C104,33 112,52 108,70 L108,0 L0,0 L0,58 C-6,50 -12,46 -10,38z"/>
+    <path android:fillColor="#12B5D6" android:fillAlpha="0.75"
+        android:pathData="M0,108 L0,74 C24,58 52,60 74,74 C92,85 102,96 108,108z"/>
+    <path android:fillColor="#43E97B" android:fillAlpha="0.45"
+        android:pathData="M58,108 C70,88 92,80 108,84 L108,108z"/>
+    <path android:fillColor="#D16BA5" android:fillAlpha="0.35"
+        android:pathData="M78,0 L108,0 L108,34 C96,20 86,8 78,0z"/>
+</vector>
